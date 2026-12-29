@@ -1,0 +1,21 @@
+{
+  "name": "our-universe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "reel": "npm --prefix tools/reel install --no-audit --no-fund && node tools/reel/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/nanum-pen-script": "^6.0.0",
+    "@fontsource/newsreader": "^6.0.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,26 @@
+# installed packages and builds
+node_modules
+dist
+.vercel
+
+# private settings
+.env
+.env.*
+*.local
+
+# system and editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+*.log
+
+# Instagram reel: kept on this computer only
+reel-output
+reel.html
+REEL.md
+src/reel.js
+src/reel.css
+src/editor.js
+tools/reel
+*.mp4
